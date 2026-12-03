@@ -17,4 +17,4 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: gold-standard-phantoms/github-actions/.github/actions/commit-check@v0.3.0
+      - uses: gold-standard-phantoms/github-actions/.github/actions/commit-check@v0.6.1
